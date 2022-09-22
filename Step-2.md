@@ -1,7 +1,5 @@
 ### [[Previous Step|Step 1]]
 
-### [[Previous Step|Step 2]]
-
 # Code Solution
 
 Now that we have created and configured the project, it's time for the fun stuff...the code.
