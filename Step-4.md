@@ -20,7 +20,7 @@ The render method for the SPFx extension will simply need to pass the SPFx exten
   }
 ```
 
-#### Properties
+### SPFxListFormWebPart Properties
 
 The relevant properties for customizing a list form are shown below.
 
@@ -37,7 +37,7 @@ The relevant properties for customizing a list form are shown below.
 | onSaved | _(item: any) => void;_ | Triggered after the list item is created. |
 | spfx | _any_ | The SPFx extension/webpart object. |
 
-##### onGetListInfo
+#### onGetListInfo
 
 The get list information properties can be updated to control the fields to render, and allows for an OData query for expanding complex field types.
 
@@ -52,7 +52,7 @@ The get list information properties can be updated to control the fields to rend
 | query | _OData_ | The OData query used to load an item. This is useful for expanding lookup field types. |
 | webUrl | _string_ | The web containing the list. |
 
-##### onDisplayFormRendering
+#### onDisplayFormRendering
 
 To further customize the list form, you can use the following properties.
 
@@ -66,7 +66,7 @@ To further customize the list form, you can use the following properties.
 | onControlRendering | _(ctrl: IFormControlProps, field: Types.SP.Field) => IFormControlProps | Promise<IFormControlProps>;_ | Allows you to customize the field control. |
 | onFormRendered | _(form:IForm) => void_ | Triggered after the form is rendered. |
 
-##### onEditFormRendering
+#### onEditFormRendering
 
 To further customize the list form, you can use the following properties.
 
@@ -80,7 +80,7 @@ To further customize the list form, you can use the following properties.
 | onControlRendering | _(ctrl: IFormControlProps, field: Types.SP.Field) => IFormControlProps | Promise&lt;IFormControlProps&gt;;_ | Allows you to customize the field control. |
 | onFormRendered | _(form:IForm) => void_ | Triggered after the form is rendered. |
 
-##### onEditFooterRendering
+#### onEditFooterRendering
 
 The edit form footer event will require you to return the tooltips group properties that is passed into the event. This will allow you to modify, add and/or remove tooltip buttons from the bottom of the form.
 
