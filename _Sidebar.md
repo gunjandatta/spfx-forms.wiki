@@ -5,5 +5,3 @@
   - [[Create Forms WebPart|Step 5]]
   - [[Build Solutions|Step 6]]
 - [[Demo|Step 7]]
-  - [[Configure List| Step 8]]
-  - [[View Custom Forms| Step 9]]
