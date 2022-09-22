@@ -77,7 +77,7 @@ To further customize the list form, you can use the following properties.
 | groupClassName | _string_ | The class name to apply to the group element. |
 | rowClassName | _string_ | The class name to apply to the row element. |
 | onControlRendered | _(ctrl: IFormControl, field: Types.SP.Field) => void;_ | Triggered after the field control is rendered. |
-| onControlRendering | _(ctrl: IFormControlProps, field: Types.SP.Field) => IFormControlProps | Promise<IFormControlProps>;_ | Allows you to customize the field control. |
+| onControlRendering | _(ctrl: IFormControlProps, field: Types.SP.Field) => IFormControlProps | Promise&lt;IFormControlProps&gt;;_ | Allows you to customize the field control. |
 | onFormRendered | _(form:IForm) => void_ | Triggered after the form is rendered. |
 
 ##### onEditFooterRendering
