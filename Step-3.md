@@ -18,6 +18,7 @@ Complete the following:
 - Clear the contents of the sass file
 - Clear the properties interface
 - Remove the `_onSave` and `_onClose` methods
+- Create the `_wp` private variable to ensure we only render the webpart once
 - Set the `onRender` method to render the custom list form
     _The [[next step|Step 4]] will give an overview of customization options._
 
@@ -54,7 +55,11 @@ export default class CustomFormFormCustomizer
     return Promise.resolve();
   }
 
+  private _wp = null;
   public render(): void {
+    // See if we have already rendered the webpart
+    if (this._wp) { return; }
+
     // Render the custom form webpart
     WebParts.SPFxListFormWebPart({
       envType: Environment.type,
