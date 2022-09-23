@@ -46,7 +46,6 @@ const LOG_SOURCE: string = 'CustomFormFormCustomizer';
 
 export default class CustomFormFormCustomizer
   extends BaseFormCustomizer<ICustomFormFormCustomizerProperties> {
-  private _wp: WebParts.ISPFxListFormWebPart = null;
 
   public onInit(): Promise<void> {
     // Add your custom initialization to this method. The framework will wait
@@ -57,11 +56,11 @@ export default class CustomFormFormCustomizer
   }
 
   public render(): void {
-    // See if we have already rendered the webpart
-    if (this._wp) { return; }
+    // See if we have already rendered the form
+    if (this.domElement.querySelector("form")) { return; }
 
     // Render the custom form webpart
-    this._wp = WebParts.SPFxListFormWebPart({
+    WebParts.SPFxListFormWebPart({
       envType: Environment.type,
       spfx: this as any
     });
