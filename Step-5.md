@@ -32,6 +32,7 @@ Complete the following:
 - Clear the `render` method
 - Remove the `getPropertyPaneConfiguration` method
 - Remove unused import statements
+- Add a private variable to ensure we only render the webpart once
 - Set the render method
 
 ### WebPart Properties
@@ -82,10 +83,14 @@ export default class ListFormManagerWebPart extends BaseClientSideWebPart<IListF
 
   private _isDarkTheme: boolean = false;
   private _environmentMessage: string = '';
+  private _wp = null;
 
   public render(): void {
+    // See if we have already rendered the webpart
+    if (this._wp) { return; }
+
     // Render the list form webpart
-    WebParts.SPFxListFormWebPart({
+    this._wp = WebParts.SPFxListFormWebPart({
       // This is from the manifest file of the custom form extension
       componentId: "7ed045f6-8c5e-4f01-8f66-ccf6f2e5c8cd",
       envType: Environment.type,
