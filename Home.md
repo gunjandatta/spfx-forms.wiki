@@ -2,7 +2,15 @@
 
 This demo will give a step-by-step tutorial of creating custom modern list forms.
 
-![Custom Form](images/demo.png)
+<table><tr><td>
+
+![Demo 1](images/demo-config-list.png)
+
+</td><td>
+
+![Demo 2](images/demo-custom-form.png)
+
+</td></tr></table>
 
 ## Required Tools
 
