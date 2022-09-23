@@ -55,13 +55,13 @@ export default class CustomFormFormCustomizer
     return Promise.resolve();
   }
 
-  private _wp = null;
+  private _wp: WebParts.ISPFxListFormWebPart = null;
   public render(): void {
     // See if we have already rendered the webpart
     if (this._wp) { return; }
 
     // Render the custom form webpart
-    WebParts.SPFxListFormWebPart({
+    this._wp = WebParts.SPFxListFormWebPart({
       envType: Environment.type,
       spfx: this as any
     });
