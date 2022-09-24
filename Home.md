@@ -4,11 +4,11 @@ This demo will give a step-by-step tutorial of creating custom modern list forms
 
 <table><tr><td>
 
-![Demo 1](images/demo-config-list.png)
+![Demo 1](https://github.com/gunjandatta/spfx-forms/wiki/images/demo-config-list.png)
 
 </td><td>
 
-![Demo 2](images/demo-custom-form.png)
+![Demo 2](https://github.com/gunjandatta/spfx-forms/wiki/images/demo-custom-form.png)
 
 </td></tr></table>
 
