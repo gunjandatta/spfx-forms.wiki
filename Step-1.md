@@ -50,20 +50,4 @@ Run the following command to add the [gd-sprest-bs](https://github.com/gunjandat
 npm i --save gd-sprest-bs
 ```
 
-
-### package.json
-
-Update the SPFx package.json build process to include a package option.
-
-```json
-{
-    "scripts": {
-        "build": "gulp bundle",
-        "clean": "gulp clean",
-        "package": "gulp clean && gulp build --ship && gulp bundle --ship && gulp package-solution --ship",
-        "test": "gulp test"
-    },
-}
-```
-
 ### [[Next Step|Step 2]]
